@@ -3,89 +3,61 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Tela inicial</title>
+<title>Ritma</title>
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
 </head>
 <body>
 
-<nav class="navbar navbar-expand-lg navbar-light bg-light">
-<div class="container-fluid">
-<a class="navbar-brand" href="index.html">
-<img src="./assets/img/image.png" alt="" width="30" height="24" class="d-inline-block align-text-top">
-Bootstrap
-</a>
-<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-<span class="navbar-toggler-icon"></span>
-</button>
-<div class="collapse navbar-collapse" id="navbarNav">
-<ul class="navbar-nav">
-<li class="nav-item">
-</li>
-<li class="nav-item">
-<a class="nav-link" href="./src/components/artigos.html">Artigos</a>
-</li>
-<li class="nav-item">
-<a class="nav-link" href="./src/components/contato.html">Contato</a>
-</li>
-</ul>
-</div>
-</div>
-</nav>
-<svg
-xmlns="http://www.w3.org/2000/svg"
-width="20"
-height="20"
-fill="none"
-stroke="currentColor"
-stroke-linecap="round"
-stroke-linejoin="round"
-stroke-width="2"
-class="me-2"
-viewBox="0 0 24 24">
-
-
-
-</svg>
-
-
-</a>
-
-</div>
-</div>
-
-</header>
+ <header>
+    <nav class="navbar navbar-expand-md navbar-dark fixed-top bg-dark shadow">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#"> RITMA</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+          <ul class="navbar-nav me-auto mb-2 mb-md-0">
+            <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="./artigos.html">Artigos</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Sobre</a></li>
+          </ul>
+          <form class="d-flex" role="search">
+            <input class="form-control me-2" type="search" placeholder="Pesquisar..." aria-label="Search">
+            <button class="btn btn-outline-info" type="submit">Buscar</button>
+          </form>
+        </div>
+      </div>
+    </nav>
+  </header>
 
 <main>
 
-<section class="py-5 text-center container">
+<section 
+  class="py-5 text-center text-white d-flex align-items-center"
+  style="
+    min-height: 500px;
+    background-image: url('.//assets/img/fundo.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+  "
+>
+  <div class="container">
+    <div class="row py-lg-5">
+      <div class="col-lg-6 col-md-8 mx-auto bg-dark bg-opacity-50 p-4 rounded">
+        <h1 class="fw-light">Ritma</h1>
 
-<div class="row py-lg-5">
+        <p class="lead">
+          Descubra o universo da música com os maiores sucessos, artistas em destaque e playlists para todos os momentos.
+        </p>
 
-<div class="col-lg-6 col-md-8 mx-auto">
-
-<h1 class="fw-light">Album example</h1>
-
-<p class="lead text-body-secondary">
-
-Something short and leading about the collection below — its contents,
-the creator, etc.
-
-</p>
-
-<p>
-
-<a href="#" class="btn btn-primary my-2">
-Main call to action
-</a>
-
-<a href="#" class="btn btn-secondary my-2">
-Secondary action
-</a>
-
-</p>
-
-</div>
-</div>
+        <p>
+          <a href="#" class="btn btn-primary my-2 me-2">Explorar músicas</a>
+          <a href="#" class="btn btn-secondary my-2">Ver artistas</a>
+        </p>
+      </div>
+    </div>
+  </div>
 </section>
 
 </main>
@@ -94,9 +66,136 @@ Secondary action
 
 <div class="container">
 
-
+<h2>Artigos</h2>
+<div class="row">
+  <div class="col-sm-6 mb-3 mb-sm-0">
+    <div class="card">
+      <div class="card-body">
+        <h5 class="card-title">Melhores álbuns do ano</h5>
+        <p class="card-text">Confira os álbuns que marcaram a cena musical em 2025.</p>
+        <a href="#" class="btn btn-primary">ler artigo</a>
+      </div>
+    </div>
+  </div>
+  <div class="col-sm-6">
+    <div class="card">
+      <div class="card-body">
+        <h5 class="card-title">História do rock</h5>
+        <p class="card-text">Leia a historia de um dos maiores generos musicais do mundo.</p>
+        <a href="#" class="btn btn-primary">ler artigo</a>
+      </div>
+    </div>
+  </div>
+  <div class="col-sm-6 mb-3 mb-sm-0">
+    <div class="card">
+      <div class="card-body">
+        <h5 class="card-title">Novos artistas</h5>
+        <p class="card-text">Confira os artistas emergentes que estão revolucionando o cenário musical.</p>
+        <a href="#" class="btn btn-primary">ler artigo</a>
+      </div>
+    </div>
+  </div>
+  <div class="col-sm-6">
+    <div class="card">
+      <div class="card-body">
+        <h5 class="card-title">Festival de música</h5>
+        <p class="card-text">Descubra os principais festivais de música do ano e não perca as melhores apresentações.</p>
+        <a href="#" class="btn btn-primary">ler artigo</a>
+      </div>
+    </div>
+  </div>
+  <div class="col-sm-6 mb-3 mb-sm-0">
+    <div class="card">
+      <div class="card-body">
+        <h5 class="card-title">História do hip hop</h5>
+        <p class="card-text">Leia a historia de um dos maiores generos musicais do mundo.</p>
+        <a href="#" class="btn btn-primary">ler artigo</a>
+      </div>
+    </div>
+  </div>
+  <div class="col-sm-6">
+    <div class="card">
+      <div class="card-body">
+        <h5 class="card-title">Música eletrônica</h5>
+        <p class="card-text">Descubra os artistas e trilhas que definem o som da cena eletrônica global.</p>
+        <a href="#" class="btn btn-primary">ler artigo</a>
+      </div>
+    </div>
+  </div>
+</div>
+<h2>Categorias</h2>
 
 <p class="mb-1">
+
+
+    <div class="row row-cols-1 row-cols-md-3 g-4">
+  <div class="col">
+    <div class="card">
+      <img src="./assets/img/cantorapop.png" class="card-img-top" alt="Cantora pop no palco">
+      <div class="card-body">
+        <h5 class="card-title">Pop</h5>
+        <p class="card-text">Os maiores sucessos do momento, com músicas envolventes e artistas que dominam as paradas.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col">
+    <div class="card">
+      <img src="./assets/img/rock.png" class="card-img-top" alt="Banda de rock se apresentando">
+      <div class="card-body">
+        <h5 class="card-title">Rock</h5>
+        <p class="card-text">Guitarras marcantes, energia intensa e clássicos que atravessam gerações.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col">
+    <div class="card">
+      <img src="./assets/img/rap.png" class="card-img-top" alt="Artista de rap no microfone">
+      <div class="card-body">
+        <h5 class="card-title">Rap</h5>
+        <p class="card-text">Rimas, batidas fortes e letras que expressam atitude, vivências e cultura urbana.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col">
+    <div class="card">
+      <img src="./assets/img/se.png" class="card-img-top" alt="Cantor sertanejo no show">
+      <div class="card-body">
+        <h5 class="card-title">Sertanejo</h5>
+        <p class="card-text">Canções emocionantes, histórias de amor e os hits mais ouvidos do Brasil.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col">
+    <div class="card">
+      <img src="./assets/img/eletronica.png" class="card-img-top" alt="DJ em festival de música eletrônica">
+      <div class="card-body">
+        <h5 class="card-title">Eletrônica</h5>
+        <p class="card-text">Batidas modernas e sons vibrantes para quem gosta de festas, energia e movimento.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col">
+    <div class="card">
+      <img src="./assets/img/mpb.png" class="card-img-top" alt="Cantor de MPB com violão">
+      <div class="card-body">
+        <h5 class="card-title">MPB</h5>
+        <p class="card-text">Melodias marcantes e letras profundas que representam a riqueza da música brasileira.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+ <footer class="footer mt-auto py-4 bg-white border-top">
+    <div class="container text-center">
+      <span class="text-muted">&copy; 2024 RITMA Blog - Todos os direitos reservados.</span>
+    </div>
+  </footer>
 
 
 </body>
